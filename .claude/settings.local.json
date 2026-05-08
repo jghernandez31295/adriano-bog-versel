@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/projects/adriano/images/**)",
+      "Read(//d/projects/adriano/**)",
+      "Bash(python3 .claude/skills/ui-ux-pro-max/scripts/search.py \"barber hair prosthesis luxury premium service\" --design-system -p \"Adriano El Rey de las Protesis\")",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"barber hair prosthesis luxury premium service\" --design-system -p \"Adriano El Rey de las Protesis\")",
+      "Bash(cp \"D:/projects/adriano/images/logo.jpeg\" \"D:/projects/adriano/adriano-blog/public/images/logo.jpeg\")",
+      "Bash(cp \"D:/projects/adriano/images/personal.jpeg\" \"D:/projects/adriano/adriano-blog/public/images/personal.jpeg\")",
+      "Bash(cp \"D:/projects/adriano/images/WhatsApp Image 2026-05-05 at 10.35.31 AM \\(1\\).jpeg\" \"D:/projects/adriano/adriano-blog/public/images/ba1.jpeg\")",
+      "Bash(cp \"D:/projects/adriano/images/WhatsApp Image 2026-05-05 at 10.35.32 AM \\(1\\).jpeg\" \"D:/projects/adriano/adriano-blog/public/images/ba2.jpeg\")",
+      "Bash(cp \"D:/projects/adriano/images/WhatsApp Image 2026-05-05 at 10.35.32 AM \\(2\\).jpeg\" \"D:/projects/adriano/adriano-blog/public/images/ba3.jpeg\")",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3001/)",
+      "Bash(grep -oP '\\(?<=>\\)[^<]{3,}\\(?=<\\)')",
+      "Bash(grep -v \"^\\\\s*$\")",
+      "Bash(grep -v \"^$\")",
+      "Bash(grep -v \"^[[:space:]]*$\")"
+    ]
+  }
+}
