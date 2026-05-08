@@ -9,7 +9,7 @@ const SMS_URL = `sms:${PHONE_NUMBER}`;
 // TODO: Replace with Adriano's actual social media handles
 const SOCIAL = {
   instagram: "https://instagram.com/INSTAGRAM_HANDLE",
-  tiktok: "https://tiktok.com/@TIKTOK_HANDLE",
+  tiktok: "https://www.tiktok.com/@elreydelasprotesis",
   facebook: "https://facebook.com/FACEBOOK_HANDLE",
 };
 
