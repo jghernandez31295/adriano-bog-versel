@@ -3,14 +3,14 @@ import { TransformationsCarousel } from "./components/TransformationsCarousel";
 import { ScrollReveal } from "./components/ScrollReveal";
 
 // TODO: Replace with Adriano's phone number (include country code, e.g. "+13051234567")
-const PHONE_NUMBER = "+13059925577";
+const PHONE_NUMBER = "+13059928577";
 const SMS_URL = `sms:${PHONE_NUMBER}`;
 
 // TODO: Replace with Adriano's actual social media handles
 const SOCIAL = {
-  instagram: "https://instagram.com/INSTAGRAM_HANDLE",
+  instagram: "https://www.instagram.com/elreydelasprotesis",
   tiktok: "https://www.tiktok.com/@elreydelasprotesis",
-  facebook: "https://facebook.com/FACEBOOK_HANDLE",
+  facebook: "https://www.facebook.com/adriano.aguero.33",
 };
 
 function MessageIcon({ className }: { className?: string }) {
